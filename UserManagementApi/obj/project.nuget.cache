@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xJwpbY64i0g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fadila\\Desktop\\CourseraDotNet\\UserManagementApi\\UserManagementApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fadila\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\Fadila\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
